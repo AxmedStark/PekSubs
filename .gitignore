@@ -1,0 +1,23 @@
+# Gradle and Kotlin build output
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+
+# IDE
+*.iml
+.idea/
+captures/
+.DS_Store
+Thumbs.db
+
+# Secrets, never commit
+secrets.properties
+google-services.json
+*.jks
+*.keystore
+
+# Logs
+*.log

@@ -1,0 +1,36 @@
+version: 2
+
+# Weekly, in few pull requests: small updates arrive grouped, every major update
+# comes alone so it can be reviewed or closed on its own.
+updates:
+  # The shared code. Library versions are in its repository, which has its own Dependabot.
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: deps
+
+  # What is left here: Gradle itself and the plugin in settings.gradle.kts.
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+    # Skip releases younger than a week, they are the ones that get pulled back.
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: deps
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: deps
+    groups:
+      actions:
+        patterns:
+          - "*"
