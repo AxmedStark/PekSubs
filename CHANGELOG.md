@@ -5,6 +5,10 @@ All notable changes to PekSubs will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-31
+### Added
+- **Money:** The app can count money without losing a cent, in 153 currencies. It knows that the yen has no cents and the Kuwaiti dinar has three digits, reads amounts typed with a dot or a comma, and never adds two different currencies.
+
 ## [0.1.0] - 2026-12-31
 ### Added
 - **First App:** PekSubs can be built and opened. It shows its name and has the duck with a "PekSubs" sign as its icon, but nothing to track yet.
