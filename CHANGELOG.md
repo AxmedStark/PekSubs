@@ -5,6 +5,10 @@ All notable changes to PekSubs will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2026-12-31
+### Added
+- **Payment Dates:** The app can say when a payment comes next: every few days, weeks, months or years, or only once. A payment of the 31st comes on the last day of short months and then on the 31st again, and one of 29 February comes back in the next leap year.
+
 ## [0.1.1] - 2026-12-31
 ### Added
 - **Money:** The app can count money without losing a cent, in 153 currencies. It knows that the yen has no cents and the Kuwaiti dinar has three digits, reads amounts typed with a dot or a comma, and never adds two different currencies.
