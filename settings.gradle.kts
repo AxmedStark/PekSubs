@@ -44,6 +44,9 @@ rootProject.name = "PekSubs"
 include(":app")
 
 // Core
+include(":core:data")
+include(":core:database")
+include(":core:domain")
 include(":core:model")
 
 // Shared with other Pek apps, from the repository pek-platform
